@@ -1,0 +1,48 @@
+{
+  "name": "dsh-timeline-float",
+  "icon": "./assets/icon.svg",
+  "version": "0.1.0",
+  "description": "Float the active Timeline task tree as a collapsible progress card in the top-right corner (desktop); narrow/H5 screens always use the stock composer dock.",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "timeline",
+    "ui",
+    "session",
+    "floating-card"
+  ],
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "README.md",
+    "LICENSE",
+    "cordis.patch.yml",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-timeline-float.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-timeline-float#readme",
+  "bugs": {
+    "url": "https://github.com/jipika/dsh-timeline-float/issues"
+  }
+}
